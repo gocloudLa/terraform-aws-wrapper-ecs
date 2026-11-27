@@ -4,7 +4,7 @@ module "ecs" {
   version  = "7.4.0"
 
   create  = true
-  name    = "${local.common_name}-${each.key}"
+  name    = try(each.value.name, "${local.common_name}-${each.key}")
   setting = try(each.value.cluster_settings, var.ecs_defaults.cluster_settings, [{ "name" : "containerInsights", "value" : "enabled" }])
   configuration = try(each.value.cluster_configuration, var.ecs_defaults.cluster_configuration,
     {
