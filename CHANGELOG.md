@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/gocloudLa/terraform-aws-wrapper-ecs/compare/v1.0.3...v1.1.0) (2026-12-10)
+
+
+### Features
+
+* **module:** add custom name option ([#12](https://github.com/gocloudLa/terraform-aws-wrapper-ecs/issues/12)) ([371edc2](https://github.com/gocloudLa/terraform-aws-wrapper-ecs/commit/371edc2ff8ee1765212dfd89b4697f56170f8fbb))
+
 ## [1.0.3](https://github.com/gocloudLa/terraform-aws-wrapper-ecs/compare/v1.0.2...v1.0.3) (2026-03-10)
 
 
